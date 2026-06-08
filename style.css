@@ -1,0 +1,35 @@
+body{
+    background-color: #020114;
+    position: relative;
+    top: 109px;
+}
+#head{
+    color: antiquewhite;
+}
+.main{
+    color: antiquewhite;
+    background-color: #180958;
+    color: rgb(22, 128, 22);
+    font-size: 22px;
+    font-weight: bold;
+    position: relative;
+    width: 200px;
+}
+#counter{
+    color: antiquewhite;
+}
+#reset{
+    background-color:  #020114;
+    color: antiquewhite;
+    border: #020114;
+}
+#plus{
+    background-color: #020114 ;
+    border: #020114;
+}
+.container{
+    background-color: #03011b;
+    height: 300px;
+    border-radius: 20px;
+    border: 1px dotted orangered;
+}
